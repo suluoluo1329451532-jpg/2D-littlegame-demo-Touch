@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 42938266, guid: e743331561ef77147ae48cda9bcb8209, type: 3}
+  m_Name: PlayMakerGlobals
+  m_EditorClassIdentifier: 
+  variables:
+    floatVariables: []
+    intVariables:
+    - useVariable: 1
+      name: "\u6570\u636E/\u4E3B\u89D2/\u751F\u547D\u503C"
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: 3
+    - useVariable: 1
+      name: "\u6570\u636E/\u6C34\u679C/\u6C34\u679C\u6570\u91CF"
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    boolVariables:
+    - useVariable: 1
+      name: isPlayerJump
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    stringVariables:
+    - useVariable: 1
+      name: "\u6570\u636E/\u5F53\u524D\u5173\u5361"
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: 
+    vector2Variables: []
+    vector3Variables: []
+    colorVariables: []
+    rectVariables: []
+    quaternionVariables: []
+    gameObjectVariables:
+    - useVariable: 1
+      name: v_mainCamera
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: {fileID: 0}
+    - useVariable: 1
+      name: player
+      tooltip: 
+      showInInspector: 0
+      networkSync: 0
+      value: {fileID: 0}
+    objectVariables: []
+    materialVariables: []
+    textureVariables: []
+    arrayVariables: []
+    enumVariables: []
+    categories:
+    - 
+    variableCategoryIDs: 000000000000000000000000000000000000000000000000
+  events:
+  - "\u6E38\u620F/\u4E3B\u89D2/\u649E\u5230\u5899"
+  - "\u6E38\u620F/\u4E3B\u89D2/\u79BB\u5F00\u5899"
+  - "\u6E38\u620F/\u4E3B\u89D2/\u53D7\u4F24"
+  - "\u6570\u636E/\u4E3B\u89D2/\u53D7\u4F24\u64CD\u4F5C"
+  - "\u6570\u636E/\u4E3B\u89D2/\u6B7B\u4EA1\u4E8B\u4EF6"
+  - "\u6570\u636E/\u4E3B\u89D2/\u53D7\u4F24\u4E8B\u4EF6"
+  - "\u6E38\u620F/\u654C\u4EBA/\u53D7\u4F24"
+  - "\u6570\u636E/\u6C34\u679C/\u589E\u52A0\u64CD\u4F5C"
+  - "\u6570\u636E/\u6C34\u679C/\u589E\u52A0\u4E8B\u4EF6"
+  - "\u6570\u636E/\u6C34\u679C/\u53D8\u66F4\u4E8B\u4EF6"
+  - "\u6570\u636E/\u4E3B\u89D2/\u751F\u547D\u589E\u52A0\u64CD\u4F5C"
+  - "\u6570\u636E/\u4E3B\u89D2/\u751F\u547D\u589E\u52A0\u4E8B\u4EF6"
+  - "\u6570\u636E\u8BBE\u7F6E\u751F\u547D\u503C"
+  - "\u6570\u636E/\u8BBE\u7F6E\u751F\u547D\u503C"
+  - "\u6570\u636E/\u8BBE\u7F6E\u6C34\u679C\u6570\u91CF"
+  - "\u6570\u636E/\u91CD\u7F6E\u751F\u547D\u503C"
+  - "\u6570\u636E/\u91CD\u7F6E\u6C34\u679C\u6570\u91CF"
+  - "\u6570\u636E/\u91CD\u7F6E\u5173\u5361"
+  - "\u6E38\u620F/\u654C\u4EBA/\u649E\u5230\u5899"
+  - "\u6E38\u620F/\u654C\u4EBA/\u5C04\u51FB"
+  - "\u6E38\u620F/\u654C\u4EBA/\u505C\u6B62\u5C04\u51FB"
+  - "\u6E38\u620F/\u673A\u5173/\u6ED1\u7D22\u5F00\u59CB"
+  - "\u6E38\u620F/\u673A\u5173/\u6ED1\u7D22\u7ED3\u675F"
